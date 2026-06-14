@@ -129,11 +129,12 @@ Features were engineered from multiple customer behavior sources.
 
 - Ensemble-based classifier
 - Captures non-linear relationships
+- Best overall performance
 
 ### XGBoost
 
 - Gradient boosting framework
-- Best overall performance
+
 
 ---
 
@@ -191,7 +192,7 @@ Used for:
 
 ### Best Model
 
-**XGBoost**
+**Random Forest**
 
 ### Best ROC-AUC
 
@@ -201,7 +202,7 @@ Used for:
 
 - Customer engagement signals contain meaningful churn information.
 - Class imbalance significantly impacts predictive performance.
-- XGBoost outperformed Logistic Regression and Random Forest.
+- Random Forest outperformed Logistic Regression and XGboost .
 - SHAP improved transparency and interpretability.
 - Early-stage churn prediction remains challenging due to noisy behavioral patterns.
 
